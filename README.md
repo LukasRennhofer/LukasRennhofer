@@ -26,9 +26,8 @@
 <hr>
 
 ### Current Projects
-
+* **[igfx](https://git.rennhofer.cloud/irregular/igfx)** — An experimental, modular CPU pathtracer with multi-threading capabilities.
 * **[irregular.graphics](https://git.rennhofer.cloud/irregular/)** — An open-source computer graphics collective.
-* **[lrcg](https://git.rennhofer.cloud/cg/lrcg)** — My computer graphics single header libraries.
 * **[Website Repository](https://git.rennhofer.cloud/website/main)** — The source code for [lukas-rennhofer.com](https://lukas-rennhofer.com/).
 
 ### Connect With Me
